@@ -38,6 +38,6 @@ Official releases come preconfigured, but since you are cloning `zls` from sourc
 
 ```bash
 cd zls # Navigate to the cloned directory
-zig build -Drelease-safe # Compile ZLS
+zig build # Compile ZLS
 zig build config # Configure it
 ```
