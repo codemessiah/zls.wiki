@@ -18,7 +18,7 @@ Open the archive to see what it holds! It should be about 5 different files. We 
 
 **If you are on macOS:** open the Finder and create a folder called `zls` in the [Downloads folder](https://support.apple.com/guide/mac-help/aside/glos170bc29a/11.0/mac/11.0).
 
-Or, **if you are on Linux, a BSD, or some Unix-like:** create a folder called `zls` in `/opt/`.
+Or, **if you are on Linux, a BSD, or some Unix-like:** create a folder called `zls` in your home directory, or anywhere else you like.
 
 Now copy all of the files from the archive into that folder you made.
 
