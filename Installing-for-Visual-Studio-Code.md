@@ -17,7 +17,7 @@ First, download `zls` from [the Releases page](https://github.com/zigtools/zls/r
 
 After downloading `zls`, we will install the [ZLS for VSCode](https://marketplace.visualstudio.com/items?itemName=AugusteRame.zls-vscode) extension from the extensions tab in Visual Studio Code:
 
-TK IMAGE
+![The ZLS for VSCode Extension](https://github.com/zigtools/zls/wiki/assets/extension-in-vscode.png)
 
 #### Configuring The Extension
 
@@ -27,4 +27,4 @@ To edit the extension, open Settings (`Ctrl + ,`), expand the Extensions section
 
 But that's only the path to the parent folder, so we will add `\zls.exe` for Windows or `/zls` otherwise. Your final settings should look like this:
 
-TK IMAGE of a correct path
+![Configuring the Extension](https://github.com/zigtools/zls/wiki/assets/path-setting-in-vscode-extension.png)
