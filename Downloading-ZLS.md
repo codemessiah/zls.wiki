@@ -16,7 +16,7 @@ Open the archive to see what it holds! It should be about 5 different files. We 
 
 **If you are on Windows:** open the File Explorer and create a folder in `C:\Program Files\` called `zls`. It will ask you to confirm.
 
-**If you are on Mac OS:** open the Finder and create a folder called `zls` in the [Downloads folder](https://support.apple.com/guide/mac-help/aside/glos170bc29a/11.0/mac/11.0).
+**If you are on macOS:** open the Finder and create a folder called `zls` in the [Downloads folder](https://support.apple.com/guide/mac-help/aside/glos170bc29a/11.0/mac/11.0).
 
 Or, **if you are on Linux, a BSD, or some Unix-like:** create a folder called `zls` in `/opt/`.
 
