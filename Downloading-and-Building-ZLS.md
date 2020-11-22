@@ -42,4 +42,11 @@ zig build # Compile ZLS
 zig build config # Configure it
 ```
 
-The `zls` executable and configuration will be saved to `zls\zig-cache\bin`. 
+The `zls` executable and configuration will be saved to `zls\zig-cache\bin`.
+
+*For more information about configuring `zls`, please see [the section on the readme page](https://github.com/zigtools/zls/blob/master/README.md#configuration-options).*
+
+#### Build Options
+| Option | Type | Default Value | What it Does |
+| --- | --- | --- | --- |
+| `-Ddata_version` | `string` (master or 0.7.0) | master | The data file version. This selects the files in the `src/data` folder that correspond to the Zig version being served.|
