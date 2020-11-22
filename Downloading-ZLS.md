@@ -35,3 +35,11 @@ git clone --recurse-submodules https://github.com/zigtools/zls.git
 ```
 
 `zls` will be found in the current directory.
+
+Official releases come preconfigured, but since you are cloning `zls` from source, you will need to be able to compile and configure it using Zig. Make sure you have Zig installed, and follow these instructions from the terminal:
+
+```bash
+cd zls # Navigate to the cloned directory
+zig build -Drelease-safe # Compile ZLS
+zig build config # Configure it
+```
