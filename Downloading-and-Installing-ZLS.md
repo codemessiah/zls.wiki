@@ -1,10 +1,8 @@
 This page describes how to download or clone `zls` and where it should be within your computer. In order to use it, you will need a client plugin for your text editor or IDE.
 
-### Table of Contents
 
-TODO
+***
 
-### Downloading and Installing ZLS
 
 `zls` can be obtained via an official release on the GitHub Releases page, or by cloning the latest development version with Git.
 
@@ -18,7 +16,7 @@ Open the archive to see what it holds! It should be about 5 different files. We 
 
 **If you are on Windows:** open the File Explorer and create a folder in `C:\Program Files\` called `zls`. It will ask you to confirm.
 
-**If you are on Mac OS:** open your file browser and create a folder TK??
+**If you are on Mac OS:** open the Finder and create a folder called `zls` in the [Downloads folder](https://support.apple.com/guide/mac-help/aside/glos170bc29a/11.0/mac/11.0).
 
 Or, **if you are on Linux, a BSD, or some Unix-like:** create a folder called `zls` in `/opt/`.
 
