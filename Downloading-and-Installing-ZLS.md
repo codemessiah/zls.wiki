@@ -8,7 +8,7 @@ This page describes how to download or clone `zls` and where it should be within
 
 If you are unsure, or don't care, we recommend using an official release.
 
-#### Using an Official Release
+### Using an Official Release
 
 Go to https://github.com/zigtools/zls/releases and click the one for your computer. The name will begin with x86_64 for 64-bit computers, and i386 for 32-bit computers.
 
@@ -24,7 +24,7 @@ Now copy all of the files from the archive into that folder you made.
 
 ZLS is installed!
 
-#### Cloning With Git
+### Cloning With Git
 
 If you need the latest version of `zls` then you will need to have `git` installed to continue.
 
