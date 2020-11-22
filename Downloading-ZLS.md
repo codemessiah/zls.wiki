@@ -1,4 +1,4 @@
-This page describes how to download or clone `zls` and where it should be within your computer. In order to use it, you will need a client plugin for your text editor or IDE.
+This page describes how to download or clone `zls` and where it should be within your computer. In order to use it, you will need a client plugin for your text editor or IDE. To install `zls` for your editor, select the appropriate page from the right side of the wiki.
 
 
 ***
