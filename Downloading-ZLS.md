@@ -41,3 +41,5 @@ cd zls # Navigate to the cloned directory
 zig build # Compile ZLS
 zig build config # Configure it
 ```
+
+The `zls` executable and configuration will be saved to `zls\zig-cache\bin`. 
