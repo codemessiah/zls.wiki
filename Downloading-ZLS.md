@@ -22,11 +22,9 @@ Or, **if you are on Linux, a BSD, or some Unix-like:** create a folder called `z
 
 Now copy all of the files from the archive into that folder you made.
 
-ZLS is installed!
-
 ### Cloning With Git
 
-If you need the latest version of `zls` then you will need to have `git` installed to continue.
+If you need the latest version of `zls` then you will need to have `git` installed to clone from source.
 
 Open a terminal (Command Prompt on Windows) and navigate to your projects directory or somewhere you don't mind `zls` being for a long while. Then, to download `zls` with Git:
 
@@ -34,7 +32,7 @@ Open a terminal (Command Prompt on Windows) and navigate to your projects direct
 git clone --recurse-submodules https://github.com/zigtools/zls.git
 ```
 
-`zls` will be found in the current directory.
+A directory named `zls` will be made.
 
 Official releases come preconfigured, but since you are cloning `zls` from source, you will need to be able to compile and configure it using Zig. Make sure you have Zig installed, and follow these instructions from the terminal:
 
