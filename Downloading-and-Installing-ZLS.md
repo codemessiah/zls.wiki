@@ -1,0 +1,39 @@
+This page describes how to download or clone `zls` and where it should be within your computer. In order to use it, you will need a client plugin for your text editor or IDE.
+
+### Table of Contents
+
+TODO
+
+### Downloading and Installing ZLS
+
+`zls` can be obtained via an official release on the GitHub Releases page, or by cloning the latest development version with Git.
+
+If you are unsure, or don't care, we recommend using an official release.
+
+#### Using an Official Release
+
+Go to https://github.com/zigtools/zls/releases and click the one for your computer. The name will begin with x86_64 for 64-bit computers, and i386 for 32-bit computers.
+
+Open the archive to see what it holds! It should be about 5 different files. We need to make a folder to hold `zls`.
+
+**If you are on Windows:** open the File Explorer and create a folder in `C:\Program Files\` called `zls`. It will ask you to confirm.
+
+**If you are on Mac OS:** open your file browser and create a folder TK??
+
+Or, **if you are on Linux, a BSD, or some Unix-like:** create a folder called `zls` in `/opt/`.
+
+Now copy all of the files from the archive into that folder you made.
+
+ZLS is installed!
+
+#### Cloning With Git
+
+If you need the latest version of `zls` then you will need to have `git` installed to continue.
+
+Open a terminal (Command Prompt on Windows) and navigate to your projects directory or somewhere you don't mind `zls` being for a long while. Then, to download `zls` with Git:
+
+```
+git clone --recurse-submodules https://github.com/zigtools/zls.git
+```
+
+`zls` will be found in the current directory.
