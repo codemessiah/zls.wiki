@@ -1,10 +1,5 @@
 ![Zig Language Server](https://raw.githubusercontent.com/zigtools/zls/master/.assets/zls.svg) (for VS Code)
 
-#### Table of Contents
-
-TO DO
-
-
 #### What is ZLS?
 `zls` is a language server for Zig, which means that it understands Zig code and provides autocomplete features, snippets, error messages, and more, all within your preferred code editor. `zls` acts as the "server", reading Zig code and providing autocompletion and other messages, as requested by a "client". Clients are the plugins you install in Visual Studio Code, Vim, or other editors to use Zig. This process the client and server communicate is known as the [Language Server Protocol](https://microsoft.github.io/language-server-protocol).
 
@@ -19,7 +14,7 @@ After downloading `zls`, we will install the [ZLS for VSCode](https://marketplac
 
 ![The ZLS for VSCode Extension](https://github.com/zigtools/zls/wiki/assets/extension-in-vscode.png)
 
-#### Configuring The Extension
+#### Configuring the Extension
 
 So the server is installed somewhere, and the client extension has been installed as well. The only thing left to do is configure the extension and let it know where `zls` is at in your computer.
 
